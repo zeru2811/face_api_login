@@ -127,7 +127,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </style>
 </head>
 <body>
-    <h1>Face Login</h1>
+    <h1>Face Login _ Test</h1>
     <div class="container">
         <video id="video" width="640" height="480" autoplay muted playsinline></video>
         <canvas id="canvas" width="640" height="480"></canvas>
